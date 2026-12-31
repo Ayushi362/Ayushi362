@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="assets/profile-banner.png" alt="Ayushi Kumari Profile Banner" width="100%" />
+</p>
 # Hey, I'm Ayushi Kumari 👋
 
 ### Computer Science Student | Software Development Enthusiast
